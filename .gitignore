@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+/bin/
+*.test
+*.out
+.env
+.env.local
+*.db
+data/
+.DS_Store
+.idea/
+.vscode/
