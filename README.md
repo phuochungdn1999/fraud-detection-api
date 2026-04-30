@@ -1,5 +1,8 @@
 # Fraud Detection API
 
+[![CI/CD](https://github.com/phuochungdn1999/fraud-detection-api/actions/workflows/ci.yml/badge.svg)](https://github.com/phuochungdn1999/fraud-detection-api/actions/workflows/ci.yml)
+
+
 Real-time card-transaction fraud scoring. A Go gateway accepts transactions, calls a Python ML sidecar running an isolation-forest model, persists scored results, and pushes high-risk alerts over Server-Sent Events.
 
 ## Architecture
